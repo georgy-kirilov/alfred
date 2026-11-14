@@ -36,19 +36,10 @@ _ReSharper*/
 # =========================================================
 # Build output
 # =========================================================
-[Dd]ebug/
-[Dd]ebugPublic/
-[Rr]elease/
-[Rr]eleases/
-x64/
-x86/
-[Ww][Ii][Nn]32/
-[Aa][Rr][Mm]/
-[Aa][Rr][Mm]64/
 [Bb]in/
 [Oo]bj/
-artifacts/
-publish/
+/artifacts/
+/publish/
 
 # =========================================================
 # Logs / temp / caches
@@ -68,6 +59,7 @@ publish/
 # =========================================================
 [Tt]est[Rr]esult*/
 [Bb]uild[Ll]og.*
+*.binlog
 *.coverage
 *.coveragexml
 coverage*.json

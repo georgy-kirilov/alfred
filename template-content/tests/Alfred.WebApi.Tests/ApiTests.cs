@@ -9,9 +9,9 @@ public sealed class ApiTests(WebApplicationFactory<Program> factory) : IClassFix
     [Fact]
     public async Task GreetShouldReturnHelloWithCorrectName()
     {
-        var response = await _client.GetAsync("/greet?name=John", TestContext.Current.CancellationToken);
+        using var response = await _client.GetAsync("/greet?name=John", TestContext.Current.CancellationToken);
 
-        response.EnsureSuccessStatusCode();
+        _ = response.EnsureSuccessStatusCode();
 
         var body = await response.Content.ReadAsStringAsync(TestContext.Current.CancellationToken);
 

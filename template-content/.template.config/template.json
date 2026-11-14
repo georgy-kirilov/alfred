@@ -30,7 +30,25 @@
       "exclude": [
         "**/[Bb]in/**",
         "**/[Oo]bj/**",
-        ".template.config/**"
+        ".template.config/**",
+        "**/.git/**",
+        "**/.vs/**",
+        "**/.idea/**",
+        "**/*.user",
+        "**/*.suo",
+        "**/.env",
+        "**/.env.*",
+        "**/[Tt]est[Rr]esult*/**",
+        "artifacts/**",
+        "publish/**",
+        "**/*.binlog",
+        "**/*.nupkg",
+        "**/*.snupkg"
+      ],
+      "modifiers": [
+        {
+          "include": [ "**/.env.example" ]
+        }
       ]
     }
   ],

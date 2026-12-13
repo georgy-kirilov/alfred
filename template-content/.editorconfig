@@ -321,9 +321,6 @@ dotnet_naming_style.interface_style.capitalization = pascal_case
 dotnet_naming_style.type_parameter_style.required_prefix = T
 dotnet_naming_style.type_parameter_style.capitalization = pascal_case
 
-dotnet_naming_style.async_method_style.required_suffix = Async
-dotnet_naming_style.async_method_style.capitalization = pascal_case
-
 # Namespaces and types
 dotnet_naming_symbols.namespaces_and_types.applicable_kinds = namespace,class,struct,enum,delegate
 dotnet_naming_symbols.namespaces_and_types.applicable_accessibilities = *
@@ -355,16 +352,6 @@ dotnet_naming_symbols.non_field_members.applicable_accessibilities = *
 dotnet_naming_rule.non_field_members.symbols = non_field_members
 dotnet_naming_rule.non_field_members.style = pascal_case
 dotnet_naming_rule.non_field_members.severity = warning
-
-# Asynchronous methods
-# Matches the async modifier, not every Task- or ValueTask-returning method.
-dotnet_naming_symbols.async_methods.applicable_kinds = method,local_function
-dotnet_naming_symbols.async_methods.applicable_accessibilities = *
-dotnet_naming_symbols.async_methods.required_modifiers = async
-
-dotnet_naming_rule.async_methods.symbols = async_methods
-dotnet_naming_rule.async_methods.style = async_method_style
-dotnet_naming_rule.async_methods.severity = warning
 
 # Constants
 # Public/protected constants already match the PascalCase field rule.
@@ -585,7 +572,7 @@ dotnet_diagnostic.CA1819.severity = suggestion
 dotnet_diagnostic.CA2211.severity = warning
 dotnet_diagnostic.CA2227.severity = suggestion
 
-# Test projects (assumes all tests are under the repository-root tests directory).
+# Test projects
 [tests/**/*.cs]
 dotnet_diagnostic.CA1707.severity = none
 

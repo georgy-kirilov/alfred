@@ -4,6 +4,16 @@
 .env
 .env.*
 !.env.example
+!.env.template
+
+appsettings.Local.json
+appsettings.*.Local.json
+
+*.pfx
+*.p12
+*.key
+*.publishsettings
+*.pubxml.user
 
 # =========================================================
 # User-specific files
@@ -13,7 +23,6 @@
 *.user
 *.userosscache
 *.sln.docstates
-*.userprefs
 *.DotSettings.user
 
 # =========================================================
@@ -21,8 +30,7 @@
 # =========================================================
 .vs/
 .idea/
-_ReSharper*/
-*.[Rr]e[Ss]harper
+_ReSharper.Caches/
 *.sln.iml
 
 .vscode/*
@@ -42,14 +50,13 @@ _ReSharper*/
 /publish/
 
 # =========================================================
-# Logs / temp / caches
+# Logs / temporary files
 # =========================================================
+[Ll]ogs/
 *.log
 *.tmp
 *.temp
-*.cache
-*.pidb
-*.svclog
+*.bak
 *.swp
 *~
 ~$*
@@ -57,9 +64,10 @@ _ReSharper*/
 # =========================================================
 # Test / coverage / benchmarking
 # =========================================================
-[Tt]est[Rr]esult*/
+[Tt]est[Rr]esults/
 [Bb]uild[Ll]og.*
 *.binlog
+*.trx
 *.coverage
 *.coveragexml
 coverage*.json
@@ -68,25 +76,12 @@ coverage*.info
 BenchmarkDotNet.Artifacts/
 
 # =========================================================
-# NuGet / packages
+# NuGet packages
 # =========================================================
 *.nupkg
 *.snupkg
 
-# Legacy packages folder (usually not needed with PackageReference)
-**/[Pp]ackages/*
-!**/[Pp]ackages/build/
-
-*.nuget.props
-*.nuget.targets
-
-# =========================================================
-# Local tool / runtime folders
-# =========================================================
-.tye/
-.fake/
-.paket/paket.exe
-paket-files/
+# Keep packages.lock.json under source control.
 
 # =========================================================
 # Frontend / web tooling
@@ -94,28 +89,7 @@ paket-files/
 node_modules/
 
 # =========================================================
-# Scaffolding / generated
-# =========================================================
-ScaffoldingReadMe.txt
-Generated\ Files/
-
-# =========================================================
-# Coverage / analysis tools
-# =========================================================
-.axoCover/*
-!.axoCover/settings.json
-*.dotCover
-OpenCover/
-
-# =========================================================
-# SQL / local databases
-# =========================================================
-*.mdf
-*.ldf
-*.ndf
-
-# =========================================================
-# OS files
+# Operating system files
 # =========================================================
 .DS_Store
 .AppleDouble
@@ -127,17 +101,7 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
-
-# =========================================================
-# Archives / installers / binaries generated locally
-# =========================================================
-*.cab
-*.msi
-*.msix
-*.msm
-*.msp
-*.stackdump
-*.lnk
+.directory
 
 # =========================================================
 # Local history
@@ -145,8 +109,3 @@ $RECYCLE.BIN/
 .history/
 .localhistory/
 .vshistory/
-
-# =========================================================
-# Misc
-# =========================================================
-mono_crash.*

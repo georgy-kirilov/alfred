@@ -1,5 +1,5 @@
 <Solution>
-  <Folder Name="/repo/">
+  <Folder Name="/config/">
     <File Path=".editorconfig" />
     <File Path=".gitattributes" />
     <File Path=".gitignore" />

@@ -12,7 +12,7 @@ It includes:
 
 ## Install and use
 
-Requires .NET SDK **11.0.100 or a later stable 11.0 SDK**.
+Requires **.NET SDK 11.0.100** or a later stable patch within the **11.0.1xx** feature band.
 
 Clone this repository and install the template from its source folder:
 
